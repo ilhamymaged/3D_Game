@@ -529,3 +529,272 @@ events:
       
       
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "vendor/glfw/CMakeLists.txt:48 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-WsBWwF"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-WsBWwF"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-WsBWwF'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7b4a9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7b4a9.dir/build.make CMakeFiles/cmTC_7b4a9.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-WsBWwF'
+        Building C object CMakeFiles/cmTC_7b4a9.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD   -o CMakeFiles/cmTC_7b4a9.dir/src.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-WsBWwF/src.c
+        Linking C executable cmTC_7b4a9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7b4a9.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_7b4a9.dir/src.c.o -o cmTC_7b4a9 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-WsBWwF'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "vendor/glfw/src/CMakeLists.txt:70 (check_function_exists)"
+    checks:
+      - "Looking for memfd_create"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kuNako"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kuNako"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "HAVE_MEMFD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kuNako'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1f3c4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1f3c4.dir/build.make CMakeFiles/cmTC_1f3c4.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kuNako'
+        Building C object CMakeFiles/cmTC_1f3c4.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=memfd_create -o CMakeFiles/cmTC_1f3c4.dir/CheckFunctionExists.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kuNako/CheckFunctionExists.c
+        Linking C executable cmTC_1f3c4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1f3c4.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=memfd_create CMakeFiles/cmTC_1f3c4.dir/CheckFunctionExists.c.o -o cmTC_1f3c4 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kuNako'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/FindX11.cmake:682 (check_library_exists)"
+      - "vendor/glfw/src/CMakeLists.txt:176 (find_package)"
+    checks:
+      - "Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ES487d"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ES487d"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "X11_LIB_X11_SOLO"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ES487d'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_63897/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_63897.dir/build.make CMakeFiles/cmTC_63897.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ES487d'
+        Building C object CMakeFiles/cmTC_63897.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -o CMakeFiles/cmTC_63897.dir/CheckFunctionExists.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ES487d/CheckFunctionExists.c
+        Linking C executable cmTC_63897
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_63897.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_63897.dir/CheckFunctionExists.c.o -o cmTC_63897  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-ES487d'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/FindX11.cmake:697 (check_function_exists)"
+      - "vendor/glfw/src/CMakeLists.txt:176 (find_package)"
+    checks:
+      - "Looking for gethostbyname"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-C7KUpU"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-C7KUpU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_GETHOSTBYNAME"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-C7KUpU'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7d797/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7d797.dir/build.make CMakeFiles/cmTC_7d797.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-C7KUpU'
+        Building C object CMakeFiles/cmTC_7d797.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -o CMakeFiles/cmTC_7d797.dir/CheckFunctionExists.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-C7KUpU/CheckFunctionExists.c
+        Linking C executable cmTC_7d797
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7d797.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_7d797.dir/CheckFunctionExists.c.o -o cmTC_7d797 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-C7KUpU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/FindX11.cmake:711 (check_function_exists)"
+      - "vendor/glfw/src/CMakeLists.txt:176 (find_package)"
+    checks:
+      - "Looking for connect"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kkpAqm"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kkpAqm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_CONNECT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kkpAqm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e1398/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e1398.dir/build.make CMakeFiles/cmTC_e1398.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kkpAqm'
+        Building C object CMakeFiles/cmTC_e1398.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -o CMakeFiles/cmTC_e1398.dir/CheckFunctionExists.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kkpAqm/CheckFunctionExists.c
+        Linking C executable cmTC_e1398
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e1398.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_e1398.dir/CheckFunctionExists.c.o -o cmTC_e1398 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-kkpAqm'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/FindX11.cmake:720 (check_function_exists)"
+      - "vendor/glfw/src/CMakeLists.txt:176 (find_package)"
+    checks:
+      - "Looking for remove"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-vHN7j9"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-vHN7j9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_REMOVE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-vHN7j9'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a385e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a385e.dir/build.make CMakeFiles/cmTC_a385e.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-vHN7j9'
+        Building C object CMakeFiles/cmTC_a385e.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -o CMakeFiles/cmTC_a385e.dir/CheckFunctionExists.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-vHN7j9/CheckFunctionExists.c
+        Linking C executable cmTC_a385e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a385e.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_a385e.dir/CheckFunctionExists.c.o -o cmTC_a385e 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-vHN7j9'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/FindX11.cmake:729 (check_function_exists)"
+      - "vendor/glfw/src/CMakeLists.txt:176 (find_package)"
+    checks:
+      - "Looking for shmat"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-Ki9fPx"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-Ki9fPx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_SHMAT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-Ki9fPx'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_71eb2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_71eb2.dir/build.make CMakeFiles/cmTC_71eb2.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-Ki9fPx'
+        Building C object CMakeFiles/cmTC_71eb2.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -o CMakeFiles/cmTC_71eb2.dir/CheckFunctionExists.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-Ki9fPx/CheckFunctionExists.c
+        Linking C executable cmTC_71eb2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_71eb2.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_71eb2.dir/CheckFunctionExists.c.o -o cmTC_71eb2 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-Ki9fPx'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/FindX11.cmake:739 (check_library_exists)"
+      - "vendor/glfw/src/CMakeLists.txt:176 (find_package)"
+    checks:
+      - "Looking for IceConnectionNumber in ICE"
+    directories:
+      source: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-v3Qx4v"
+      binary: "/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-v3Qx4v"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ilhamymaged/Dev/GameEngine/vendor/glfw/CMake/modules"
+    buildResult:
+      variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-v3Qx4v'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_585ad/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_585ad.dir/build.make CMakeFiles/cmTC_585ad.dir/build
+        gmake[1]: Entering directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-v3Qx4v'
+        Building C object CMakeFiles/cmTC_585ad.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -o CMakeFiles/cmTC_585ad.dir/CheckFunctionExists.c.o -c /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-v3Qx4v/CheckFunctionExists.c
+        Linking C executable cmTC_585ad
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_585ad.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_585ad.dir/CheckFunctionExists.c.o -o cmTC_585ad  -lICE 
+        gmake[1]: Leaving directory '/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles/CMakeScratch/TryCompile-v3Qx4v'
+        
+      exitCode: 0
+...

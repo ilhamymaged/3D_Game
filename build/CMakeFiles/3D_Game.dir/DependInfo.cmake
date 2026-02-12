@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/ilhamymaged/Dev/GameEngine/vendor/glad/src/glad.c" "CMakeFiles/3D_Game.dir/vendor/glad/src/glad.c.o" "gcc" "CMakeFiles/3D_Game.dir/vendor/glad/src/glad.c.o.d"
   "/home/ilhamymaged/Dev/GameEngine/src/main.cpp" "CMakeFiles/3D_Game.dir/src/main.cpp.o" "gcc" "CMakeFiles/3D_Game.dir/src/main.cpp.o.d"
   )
 

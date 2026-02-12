@@ -64,29 +64,81 @@ CMAKE_BINARY_DIR = /home/ilhamymaged/Dev/GameEngine/build
 
 # The main recursive "all" target.
 all: CMakeFiles/3D_Game.dir/all
+all: vendor/glfw/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
-preinstall:
+preinstall: vendor/glfw/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/3D_Game.dir/clean
+clean: vendor/glfw/clean
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory vendor/glfw
+
+# Recursive "all" directory target.
+vendor/glfw/all: vendor/glfw/src/all
+vendor/glfw/all: vendor/glfw/docs/all
+.PHONY : vendor/glfw/all
+
+# Recursive "preinstall" directory target.
+vendor/glfw/preinstall: vendor/glfw/src/preinstall
+vendor/glfw/preinstall: vendor/glfw/docs/preinstall
+.PHONY : vendor/glfw/preinstall
+
+# Recursive "clean" directory target.
+vendor/glfw/clean: vendor/glfw/CMakeFiles/uninstall.dir/clean
+vendor/glfw/clean: vendor/glfw/src/clean
+vendor/glfw/clean: vendor/glfw/docs/clean
+.PHONY : vendor/glfw/clean
+
+#=============================================================================
+# Directory level rules for directory vendor/glfw/docs
+
+# Recursive "all" directory target.
+vendor/glfw/docs/all:
+.PHONY : vendor/glfw/docs/all
+
+# Recursive "preinstall" directory target.
+vendor/glfw/docs/preinstall:
+.PHONY : vendor/glfw/docs/preinstall
+
+# Recursive "clean" directory target.
+vendor/glfw/docs/clean:
+.PHONY : vendor/glfw/docs/clean
+
+#=============================================================================
+# Directory level rules for directory vendor/glfw/src
+
+# Recursive "all" directory target.
+vendor/glfw/src/all: vendor/glfw/src/CMakeFiles/glfw.dir/all
+.PHONY : vendor/glfw/src/all
+
+# Recursive "preinstall" directory target.
+vendor/glfw/src/preinstall:
+.PHONY : vendor/glfw/src/preinstall
+
+# Recursive "clean" directory target.
+vendor/glfw/src/clean: vendor/glfw/src/CMakeFiles/glfw.dir/clean
+vendor/glfw/src/clean: vendor/glfw/src/CMakeFiles/update_mappings.dir/clean
+.PHONY : vendor/glfw/src/clean
 
 #=============================================================================
 # Target rules for target CMakeFiles/3D_Game.dir
 
 # All Build rule for target.
-CMakeFiles/3D_Game.dir/all:
+CMakeFiles/3D_Game.dir/all: vendor/glfw/src/CMakeFiles/glfw.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/3D_Game.dir/build.make CMakeFiles/3D_Game.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/3D_Game.dir/build.make CMakeFiles/3D_Game.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles --progress-num=1,2 "Built target 3D_Game"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles --progress-num=1,2,3 "Built target 3D_Game"
 .PHONY : CMakeFiles/3D_Game.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/3D_Game.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 48
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/3D_Game.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 0
 .PHONY : CMakeFiles/3D_Game.dir/rule
@@ -99,6 +151,84 @@ CMakeFiles/3D_Game.dir/rule: cmake_check_build_system
 CMakeFiles/3D_Game.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/3D_Game.dir/build.make CMakeFiles/3D_Game.dir/clean
 .PHONY : CMakeFiles/3D_Game.dir/clean
+
+#=============================================================================
+# Target rules for target vendor/glfw/CMakeFiles/uninstall.dir
+
+# All Build rule for target.
+vendor/glfw/CMakeFiles/uninstall.dir/all:
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/CMakeFiles/uninstall.dir/build.make vendor/glfw/CMakeFiles/uninstall.dir/depend
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/CMakeFiles/uninstall.dir/build.make vendor/glfw/CMakeFiles/uninstall.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles --progress-num= "Built target uninstall"
+.PHONY : vendor/glfw/CMakeFiles/uninstall.dir/all
+
+# Build rule for subdir invocation for target.
+vendor/glfw/CMakeFiles/uninstall.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 0
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vendor/glfw/CMakeFiles/uninstall.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 0
+.PHONY : vendor/glfw/CMakeFiles/uninstall.dir/rule
+
+# Convenience name for target.
+uninstall: vendor/glfw/CMakeFiles/uninstall.dir/rule
+.PHONY : uninstall
+
+# clean rule for target.
+vendor/glfw/CMakeFiles/uninstall.dir/clean:
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/CMakeFiles/uninstall.dir/build.make vendor/glfw/CMakeFiles/uninstall.dir/clean
+.PHONY : vendor/glfw/CMakeFiles/uninstall.dir/clean
+
+#=============================================================================
+# Target rules for target vendor/glfw/src/CMakeFiles/glfw.dir
+
+# All Build rule for target.
+vendor/glfw/src/CMakeFiles/glfw.dir/all:
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/src/CMakeFiles/glfw.dir/build.make vendor/glfw/src/CMakeFiles/glfw.dir/depend
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/src/CMakeFiles/glfw.dir/build.make vendor/glfw/src/CMakeFiles/glfw.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles --progress-num=4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48 "Built target glfw"
+.PHONY : vendor/glfw/src/CMakeFiles/glfw.dir/all
+
+# Build rule for subdir invocation for target.
+vendor/glfw/src/CMakeFiles/glfw.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 45
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vendor/glfw/src/CMakeFiles/glfw.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 0
+.PHONY : vendor/glfw/src/CMakeFiles/glfw.dir/rule
+
+# Convenience name for target.
+glfw: vendor/glfw/src/CMakeFiles/glfw.dir/rule
+.PHONY : glfw
+
+# clean rule for target.
+vendor/glfw/src/CMakeFiles/glfw.dir/clean:
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/src/CMakeFiles/glfw.dir/build.make vendor/glfw/src/CMakeFiles/glfw.dir/clean
+.PHONY : vendor/glfw/src/CMakeFiles/glfw.dir/clean
+
+#=============================================================================
+# Target rules for target vendor/glfw/src/CMakeFiles/update_mappings.dir
+
+# All Build rule for target.
+vendor/glfw/src/CMakeFiles/update_mappings.dir/all:
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/src/CMakeFiles/update_mappings.dir/build.make vendor/glfw/src/CMakeFiles/update_mappings.dir/depend
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/src/CMakeFiles/update_mappings.dir/build.make vendor/glfw/src/CMakeFiles/update_mappings.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ilhamymaged/Dev/GameEngine/build/CMakeFiles --progress-num=49 "Built target update_mappings"
+.PHONY : vendor/glfw/src/CMakeFiles/update_mappings.dir/all
+
+# Build rule for subdir invocation for target.
+vendor/glfw/src/CMakeFiles/update_mappings.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 vendor/glfw/src/CMakeFiles/update_mappings.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ilhamymaged/Dev/GameEngine/build/CMakeFiles 0
+.PHONY : vendor/glfw/src/CMakeFiles/update_mappings.dir/rule
+
+# Convenience name for target.
+update_mappings: vendor/glfw/src/CMakeFiles/update_mappings.dir/rule
+.PHONY : update_mappings
+
+# clean rule for target.
+vendor/glfw/src/CMakeFiles/update_mappings.dir/clean:
+	$(MAKE) $(MAKESILENT) -f vendor/glfw/src/CMakeFiles/update_mappings.dir/build.make vendor/glfw/src/CMakeFiles/update_mappings.dir/clean
+.PHONY : vendor/glfw/src/CMakeFiles/update_mappings.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
