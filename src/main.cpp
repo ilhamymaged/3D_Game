@@ -1,8 +1,10 @@
-#include <glad/glad.h>
-#include <GLFW/glfw3.h>
-#include <iostream>
+#include <core/app.h>
 
 int main() 
 {
-    std::cout << "Hello, world!\n";
+    Application* application = new Application("OpenGL Game", 1280, 720);
+    application->Run();
+    application->Quit();
+
+    delete application;
 }
